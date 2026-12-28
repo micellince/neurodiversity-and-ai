@@ -1,0 +1,267 @@
+{
+  "R01": {
+    "kind": "Eye tracking",
+    "title": "Hyper-focus, sticky attention, and springy attention in young autistic children: Associations with sensory behaviors and cognitive ability",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38840328/"
+  },
+  "R02": {
+    "kind": "Review",
+    "title": "Flow and Similar Attentional States in Autism and ADHD: A Scoping Review of Similarities and Differences",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42821578/"
+  },
+  "R03": {
+    "kind": "Theory",
+    "title": "Attention, monotropism and the diagnostic criteria for autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15857859/"
+  },
+  "R04": {
+    "kind": "Architecture",
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  "R05": {
+    "kind": "LLM evaluation",
+    "title": "LLMs Get Lost In Multi-Turn Conversation",
+    "url": "https://arxiv.org/abs/2505.06120"
+  },
+  "R06": {
+    "kind": "Adult language study",
+    "title": "Autistic and non-autistic adults use discourse context to determine a speaker’s intention to request",
+    "url": "https://doi.org/10.1007/s10339-024-01229-6"
+  },
+  "R07": {
+    "kind": "Human and model comparison",
+    "title": "Testing theory of mind in large language models and humans",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38769463/"
+  },
+  "R08": {
+    "kind": "Human and model comparison",
+    "title": "Understanding Conversational Implicatures in Humans and LLMs",
+    "url": "https://aclanthology.org/2026.acl-srw.66/"
+  },
+  "R09": {
+    "kind": "Dataset",
+    "title": "CPED: A Large-Scale Chinese Personalized and Emotional Dialogue Dataset for Conversational AI",
+    "url": "https://arxiv.org/abs/2205.14727"
+  },
+  "R10": {
+    "kind": "Child language study",
+    "title": "Statistical word learning in children with autism spectrum disorder and specific language impairment",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28464253/"
+  },
+  "R11": {
+    "kind": "Child language study",
+    "title": "Dissociation Between Linguistic and Nonlinguistic Statistical Learning in Children with Autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36749457/"
+  },
+  "R12": {
+    "kind": "Simulation",
+    "title": "A connectionist model of category learning by individuals with high-functioning autism spectrum disorder",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23299250/"
+  },
+  "R13": {
+    "kind": "Transformer experiment",
+    "title": "Data Distributional Properties Drive Emergent In-Context Learning in Transformers",
+    "url": "https://arxiv.org/abs/2205.05055"
+  },
+  "R14": {
+    "kind": "Preprint · referential communication",
+    "title": "Ad hoc conceptual pacts generalize to undiscussed objects",
+    "url": "https://arxiv.org/abs/2509.05566"
+  },
+  "R15": {
+    "kind": "Theory",
+    "title": "An aberrant precision account of autism",
+    "url": "https://doi.org/10.3389/fnhum.2014.00302"
+  },
+  "R16": {
+    "kind": "Meta-analysis",
+    "title": "A Systematic Review and Meta-analysis of Empirical Evidence for the Simple Bayesian Model of Autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40576893/"
+  },
+  "R17": {
+    "kind": "Human learning study",
+    "title": "Statistical context dictates the relationship between feedback-related EEG signals and learning",
+    "url": "https://elifesciences.org/articles/46975"
+  },
+  "R18": {
+    "kind": "Architecture",
+    "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+    "url": "https://arxiv.org/abs/2301.08243"
+  },
+  "R19": {
+    "kind": "Dataset",
+    "title": "Numenta Anomaly Benchmark · Data",
+    "url": "https://github.com/numenta/NAB/blob/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/data/README.md"
+  },
+  "R20": {
+    "kind": "Theory",
+    "title": "Uncertainty, neuromodulation, and attention",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15944135/"
+  },
+  "R21": {
+    "kind": "Animal study",
+    "title": "Increased Excitation-Inhibition Ratio Stabilizes Synapse and Circuit Excitability in Four Autism Mouse Models",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30679017/"
+  },
+  "R22": {
+    "kind": "Theory",
+    "title": "The Intense World Theory – A Unifying Theory of the Neurobiology of Autism",
+    "url": "https://doi.org/10.3389/fnhum.2010.00224"
+  },
+  "R23": {
+    "kind": "Theory",
+    "title": "Large-scale brain networks and psychopathology: a unifying triple network model",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21908230/"
+  },
+  "R24": {
+    "kind": "Reward learning",
+    "title": "A neural substrate of prediction and reward",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+  },
+  "R25": {
+    "kind": "Review",
+    "title": "Decision Utility, Incentive Salience, and Cue-Triggered “Wanting”",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190099/"
+  },
+  "R26": {
+    "kind": "Computational theory",
+    "title": "Homeostatic reinforcement learning for integrating reward collection and physiological stability",
+    "url": "https://elifesciences.org/articles/04811"
+  },
+  "R27": {
+    "kind": "Conceptual preprint",
+    "title": "Autism as LLM-Style Cognitive Architecture — A Computational Framework for Understanding Neurodivergent Learning and Cognition",
+    "url": "https://zenodo.org/records/20290628"
+  },
+  "R28": {
+    "kind": "Documentation",
+    "title": "Hugging Face Tokenizers · The tokenization pipeline",
+    "url": "https://huggingface.co/docs/tokenizers/main/guides/pipeline"
+  },
+  "R29": {
+    "kind": "Psychology experiments",
+    "title": "Forgetting all else: on the antecedents and consequences of goal shielding",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12500810/"
+  },
+  "R30": {
+    "kind": "Adult language study",
+    "title": "“Second guessing yourself all the time about what they really mean…”: Cognitive differences between autistic and non-autistic adults in understanding implied meaning",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32686325/"
+  },
+  "R31": {
+    "kind": "Registered report",
+    "title": "Stage 2 registered report: investigating a preference for certainty in conversation among autistic adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35295559/"
+  },
+  "R32": {
+    "kind": "EEG and GPT-2 surprisal · Li et al. (2026)",
+    "title": "Semantic Processing in Autism During Speech-in-Music Listening: Insights From Congruency and Surprisal-Based N400 Analyses",
+    "url": "https://doi.org/10.1111/psyp.70232"
+  },
+  "R33": {
+    "kind": "Transformer evaluation · Liu et al. (2022)",
+    "title": "Evaluating the Performance of Transformer-based Language Models for Neuroatypical Language",
+    "url": "https://aclanthology.org/2022.coling-1.301/"
+  },
+  "R34": {
+    "kind": "Interviews · autistic adults",
+    "title": "“In a State of Flow”: A Qualitative Examination of Autistic Adults’ Phenomenological Experiences of Task Immersion",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39371355/"
+  },
+  "R35": {
+    "kind": "Selective attention · personalized distractors",
+    "title": "A few of my favorite things: circumscribed interests in autism are not accompanied by increased attentional salience on a personalized selective attention task",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28413601/"
+  },
+  "R36": {
+    "kind": "Animal study · Schmitt et al. (2017)",
+    "title": "Thalamic amplification of cortical connectivity sustains attentional control",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28467827/"
+  },
+  "R37": {
+    "kind": "Child visual search",
+    "title": "Superior visual search in autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11424657/"
+  },
+  "R38": {
+    "kind": "Vision Transformer features",
+    "title": "AnomalyDINO: Boosting Patch-based Few-shot Anomaly Detection with DINOv2",
+    "url": "https://arxiv.org/abs/2405.14529"
+  },
+  "R39": {
+    "kind": "Child sequence learning",
+    "title": "Learning in autism: implicitly superb",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20661300/"
+  },
+  "R40": {
+    "kind": "Transformer circuits",
+    "title": "In-context Learning and Induction Heads",
+    "url": "https://arxiv.org/abs/2209.11895"
+  },
+  "R41": {
+    "kind": "Child categorization",
+    "title": "Category learning in autism: Are some situations better than others?",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34582232/"
+  },
+  "R42": {
+    "kind": "Child pragmatics",
+    "title": "Hey! It was just a joke! Understanding propositions and propositional attitudes by normally developing children and children with autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9334521/"
+  },
+  "R43": {
+    "kind": "Mixed-age meta-analysis",
+    "title": "Global processing takes time: A meta-analysis on local-global visual processing in ASD",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25420221/"
+  },
+  "R44": {
+    "kind": "Multimodal model evaluation",
+    "title": "ChatGPT and CLT: Investigating differences in multimodal processing",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2949948824000611"
+  },
+  "R45": {
+    "kind": "Child rule switching",
+    "title": "Behavioural flexibility of children with Autism Spectrum Disorder on a card-sorting task with varying task difficulty",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30302414/"
+  },
+  "R46": {
+    "kind": "Child transfer study",
+    "title": "Learning, plasticity, and atypical generalization in children with autism",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25561418/"
+  },
+  "R47": {
+    "kind": "Semantic parsing benchmark",
+    "title": "COGS: A Compositional Generalization Challenge Based on Semantic Interpretation",
+    "url": "https://arxiv.org/abs/2010.05465"
+  },
+  "R48": {
+    "kind": "Video feature prediction",
+    "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
+    "url": "https://arxiv.org/abs/2404.08471"
+  },
+  "R49": {
+    "kind": "Transformer follow-up",
+    "title": "The Devil is in the Detail: Simple Tricks Improve Systematic Generalization of Transformers",
+    "url": "https://arxiv.org/abs/2108.12284"
+  },
+  "R50": {
+    "kind": "Autistic adolescents’ perspectives",
+    "title": "Perspectives of Autistic Adolescents on What is Important for Their Quality of Life",
+    "url": "https://link.springer.com/article/10.1007/s10803-026-07464-4"
+  },
+  "R51": {
+    "kind": "Agent architecture",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://arxiv.org/abs/2304.03442"
+  },
+  "R52": {
+    "kind": "Long-term memory benchmark",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "url": "https://arxiv.org/abs/2410.10813"
+  },
+  "R53": {
+    "kind": "Gated recurrent unit",
+    "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+    "url": "https://aclanthology.org/D14-1179/"
+  }
+}

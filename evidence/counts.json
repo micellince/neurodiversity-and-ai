@@ -1,0 +1,99 @@
+{
+  "E1": {
+    "all": {
+      "cut": 173349,
+      "feedback": 197068,
+      "n": 209952,
+      "conflict": 195149
+    },
+    "same": {
+      "cut": 148015,
+      "feedback": 172234,
+      "n": 180412,
+      "conflict": 170117
+    },
+    "switch": {
+      "cut": 17030,
+      "feedback": 16530,
+      "n": 20792,
+      "conflict": 16728
+    },
+    "start": {
+      "cut": 8304,
+      "feedback": 8304,
+      "n": 8748,
+      "conflict": 8304
+    }
+  },
+  "E2": {
+    "equal": {
+      "disagreement": 29.370117,
+      "best_both_different": 12.70752,
+      "best_one": 9.350586,
+      "best_none_diff": 7.312012
+    },
+    "single": {
+      "disagreement": 3.210449,
+      "best_both_different": 0.0,
+      "best_one": 2.148438,
+      "best_none_diff": 1.062012
+    }
+  },
+  "E3": {
+    "raw": [
+      14,
+      14,
+      18,
+      18,
+      16,
+      17,
+      17,
+      16
+    ],
+    "scale": [
+      11,
+      9,
+      13,
+      12,
+      10,
+      10,
+      8,
+      10
+    ]
+  },
+  "E4": {
+    "irony": 148,
+    "command": 192,
+    "n": 27438,
+    "irony_AP": {
+      "actor": 0.03987773928580458,
+      "context": 0.025239021922115787,
+      "ownGuess": 0.01734180816688967,
+      "show": 0.041459101354938806
+    }
+  },
+  "E5": {
+    "hit": 155,
+    "n": 3020,
+    "new": 2718,
+    "newToFamily": 265,
+    "newToOther": 35,
+    "offered": 458,
+    "old": 302,
+    "wrongOld": 3
+  },
+  "E6": {
+    "fragmented": {
+      "turns": 120,
+      "gapSeconds": 7080,
+      "receipts": 0,
+      "remaining": 480
+    },
+    "paired": {
+      "turns": 120,
+      "gapSeconds": 7080,
+      "receipts": 60,
+      "remaining": 0
+    }
+  }
+}
