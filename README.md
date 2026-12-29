@@ -1,6 +1,6 @@
 # 神经多样性与人工智能 · Neurodiversity and AI
 
-**作者 / Author · Orion**　·　2026-12-28
+**作者 / Author · Orion**　·　2026-12-29
 
 我们从 AI 如何在跨会话、跨模型时保留个体性出发，研究记忆、预测和注意力。我们也关心谱系人士怎样按自己的意愿参与社会生活，以及沟通双方怎样更好地理解彼此。仓库收录中英文短文、研究来源与程序实验汇总。这些研究笔记不提供诊断或干预建议。
 
@@ -19,6 +19,8 @@ How can an AI retain its individuality across sessions and models? What supports
 05 · [偏了两度，要不要改掉昨天的判断？](notes/04-surprise.zh.md) · [Two degrees off. Should you change your mind?](notes/04-surprise.en.md)
 
 06 · [知道结局，为什么还要再来一次？](notes/05-preference.zh.md) · [Why repeat an ending you already know?](notes/05-preference.en.md)
+
+07 · [听见了，也记住了，为什么没改主意？](notes/07-reinterpretation.zh.md) · [Heard it, remembered it. Why didn’t the decision change?](notes/07-reinterpretation.en.md)
 
 A · [“对刺激很敏感”究竟指什么？](notes/06-reading.zh.md) · [What does “sensitive to input” mean?](notes/06-reading.en.md)
 

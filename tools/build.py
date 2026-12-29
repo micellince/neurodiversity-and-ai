@@ -14,9 +14,10 @@ topics={
 '03':('学会一个词','Learning','统计学习 / statistical learning, word segmentation, tokenizer, generalization'),
 '04':('预测与意外','Prediction','精度加权 / precision weighting, predictive processing, I-JEPA'),
 '05':('形成偏好','Preference','内稳态 / homeostasis, incentive salience, reward prediction error, autonomy'),
+'07':('线索与判断','Changing a judgment','autism, 孤独症, 反讽 / irony, 意图 / intent, 旁听 / overhearing, monotropism, 因果注意力 / causal attention, multi-head attention, cue integration'),
 '06':('六条研究线','Reading map','神经调制 / neuromodulation, excitation and inhibition, triple network, intense world theory')}
-order=['opening','01','02','03','04','05','06','00']
-number=dict(zip(order,('01','02','03','04','05','06','A','B')))
+order=['opening','01','02','03','04','05','07','06','00']
+number=dict(zip(order,('01','02','03','04','05','06','07','A','B')))
 assert set(order)==set(topics)==set(number)
 esc=html.escape
 # An article link names its sibling file in Markdown and its section in the single-page reader.
@@ -42,7 +43,7 @@ def clean(t):
 pages=[]
 records=[]
 used=set()
-readme=['# 神经多样性与人工智能 · Neurodiversity and AI',f'**作者 / Author · {AUTHOR}**　·　2026-12-28','我们从 AI 如何在跨会话、跨模型时保留个体性出发，研究记忆、预测和注意力。我们也关心谱系人士怎样按自己的意愿参与社会生活，以及沟通双方怎样更好地理解彼此。仓库收录中英文短文、研究来源与程序实验汇总。这些研究笔记不提供诊断或干预建议。','How can an AI retain its individuality across sessions and models? What supports two-way communication and participation on autistic people’s own terms? We explore memory, prediction and attention through bilingual essays, research sources and software experiments. These research notes are for discussion and do not offer clinical advice.','[离线阅读 · Reader](index.html) · [逐段索引 · JSONL](index.jsonl) · [来源 · Sources](sources.json) · [汇总数字 · Evidence](evidence/README.md)']
+readme=['# 神经多样性与人工智能 · Neurodiversity and AI',f'**作者 / Author · {AUTHOR}**　·　2026-12-29','我们从 AI 如何在跨会话、跨模型时保留个体性出发，研究记忆、预测和注意力。我们也关心谱系人士怎样按自己的意愿参与社会生活，以及沟通双方怎样更好地理解彼此。仓库收录中英文短文、研究来源与程序实验汇总。这些研究笔记不提供诊断或干预建议。','How can an AI retain its individuality across sessions and models? What supports two-way communication and participation on autistic people’s own terms? We explore memory, prediction and attention through bilingual essays, research sources and software experiments. These research notes are for discussion and do not offer clinical advice.','[离线阅读 · Reader](index.html) · [逐段索引 · JSONL](index.jsonl) · [来源 · Sources](sources.json) · [汇总数字 · Evidence](evidence/README.md)']
 for i in order:
     z,e,tags=topics[i]
     entry=[]
@@ -68,7 +69,7 @@ for i in order:
             used.update(ids)
             if not kind:
                 kind='analysis' if any(k in E for k in ids) else ('literature' if ids else 'discussion')
-            records.append(dict(id=aid,author=AUTHOR,language=lang,document=p.stem.split('.')[0],title=title,subtitle=subtitle,order=number[i],topics=tags,abstract=summary,section=heading,text=clean(part),type=kind,scope=limit,source_ids=ids,external_sources=[S[k] for k in ids if k in S],evidence=['evidence/README.md#'+k.lower() for k in ids if k in E],markdown=link,reader='index.html#'+aid,revision_date="2026-12-28",status='published'))
+            records.append(dict(id=aid,author=AUTHOR,language=lang,document=p.stem.split('.')[0],title=title,subtitle=subtitle,order=number[i],topics=tags,abstract=summary,section=heading,text=clean(part),type=kind,scope=limit,source_ids=ids,external_sources=[S[k] for k in ids if k in S],evidence=['evidence/README.md#'+k.lower() for k in ids if k in E],markdown=link,reader='index.html#'+aid,revision_date="2026-12-29" if i=="07" else "2026-12-28",status='published'))
             return kind
         for j,part in enumerate(pp[2:],1):
             aid=f'{page}-{j:02}'
@@ -81,6 +82,8 @@ for i in order:
                 head,divider,*rows=[[v.strip() for v in line.strip('|').split('|')] for line in part.splitlines()]
                 assert len(head)==3 and divider==['---']*3 and rows
                 kind='research-question' if head[0] in ('研究方向','Research area') else 'comparison'
+                if i=='07':
+                    kind='literature-comparison'
                 content.append(f'<table class="comparison" id="{aid}" aria-label="{esc(heading)}"><thead><tr>')
                 content.extend(f'<th scope="col">{md(v)}</th>' for v in head)
                 content.append('</tr></thead><tbody>')
@@ -117,7 +120,7 @@ for lang in ['zh','en']:
     h,blurb=map(esc,lead[3:5])
     nav=''.join(f'<a href="#{lang}-{i}"><small>{number[i]}</small> {topics[i][int(not zh)]}</a>' for i in order)
     legend='R 指向外部文献，E 指向程序实验。文中的示例与研究结果分开标注。' if zh else 'R links to sources, E to software results. Examples are distinct from research findings.'
-    out.append(f'<section id="{lang}" lang="{("zh-Hans" if zh else "en")}"><div class="intro" id="{lang}-opening"><small>№ 01　 /　{AUTHOR}　 /　22 — 28 DEC 2026</small><h1 id="{lang}-title">{h}</h1><h2 id="{lang}-subtitle">{blurb}</h2></div><aside><nav>{nav}<a href="#evidence">∑　{"六组实验" if zh else "Experiments"}</a><a href="#refs">↗　{"查文献" if zh else "Sources"}</a></nav><div class="hint">{legend}</div></aside><div class="notes">')
+    out.append(f'<section id="{lang}" lang="{("zh-Hans" if zh else "en")}"><div class="intro" id="{lang}-opening"><small>№ 01　 /　{AUTHOR}　 /　22 — 29 DEC 2026</small><h1 id="{lang}-title">{h}</h1><h2 id="{lang}-subtitle">{blurb}</h2></div><aside><nav>{nav}<a href="#evidence">∑　{"六组实验" if zh else "Experiments"}</a><a href="#refs">↗　{"查文献" if zh else "Sources"}</a></nav><div class="hint">{legend}</div></aside><div class="notes">')
     for l,i,page,title,subtitle,summary,content in pages:
         if l!=lang:continue
         if i=='opening':

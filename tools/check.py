@@ -65,9 +65,16 @@ assert round(d['E2']['equal']['best_both_different'],2)==12.71
 assert d['E4']['command']+d['E4']['irony']==340
 for lang,title,subtitle in [('zh','神经多样性与人工智能','孤独症谱系与 Transformers'),('en','Neurodiversity and Artificial Intelligence','The Autism Spectrum and Transformers')]:
     items=[r for r in rs if r['language']==lang]
-    assert list(dict.fromkeys(r['order'] for r in items))==['01','02','03','04','05','06','A','B']
+    assert list(dict.fromkeys(r['order'] for r in items))==['01','02','03','04','05','06','07','A','B']
     comparisons=[r for r in items if r['type']=='comparison']
     assert len(comparisons)==8
+    rows=[r for r in items if r['type']=='literature-comparison']
+    assert len(rows)==5 and all(r['order']=='07' and r['source_ids']==['R54'] for r in rows)
+    accuracy=[(96.7,90.0),(83.6,73.2),(82.3,76.2),(84.1,76.0),(68.9,74.6)]
+    assert [tuple(map(float,re.findall(r'(\d+\.\d+)%',r['text']))) for r in rows]==accuracy
+    assert round(accuracy[-1][1]-accuracy[-1][0],1)==5.7
+    assert all(r['scope'] and r['revision_date']=='2026-12-29' for r in rows)
+    assert len([r for r in rs if r['language']=='zh'])==len([r for r in rs if r['language']=='en'])
     research=[r for r in items if r['type']=='research-question']
     assert len(research)==6 and all(r['order']=='01' and r['external_sources'] for r in research)
     opening=read('index.html').split(f'<article id="{lang}-opening-text"',1)[1].split('</article>',1)[0]
